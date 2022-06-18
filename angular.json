@@ -95,8 +95,7 @@
             ],
             "styles": [
               "src/styles.css",
-              //"node_modules/materialize-css/dist/css/materialize.min.css" 
-              "node_modules/bulma/css/bulma.min.css" 
+              "../node_modules/bootstrap/dist/css/bootstrap.min.css" 
             ],
             "scripts": []
           }

@@ -7,6 +7,12 @@ import { ArticleComponent } from './article/article.component';
 import { GenerationsComponent } from './composants/generations/generations.component';
 import { PokemonsComponent } from './composants/pokemons/pokemons.component';
 
+ // locale : France 
+import { LOCALE_ID } from '@angular/core'; 
+import { registerLocaleData } from '@angular/common'; 
+import localeFR from '@angular/common/locales/fr'; 
+registerLocaleData(localeFR); 
+
 @NgModule({
   declarations: [
     AppComponent,
